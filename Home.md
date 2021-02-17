@@ -1,1 +1,4 @@
-Welcome to the regex wiki!
+Regex wiki
+
+- [ip](ip)
+- [checkChar](checkChar)
